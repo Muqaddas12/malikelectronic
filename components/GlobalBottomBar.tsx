@@ -14,11 +14,14 @@ import { useLanguage } from '@/context/LanguageContext';
 import { useTheme } from '@/context/ThemeContext';
 import { tr } from '@/data/translations';
 import { useBench } from '@/utils/benchStore';
+import { useShopCart } from '@/utils/shopCartStore';
 
 function GlobalBottomBar() {
   const { language, isHindi } = useLanguage();
   const { colors } = useTheme();
   const { favorites } = useBench();
+  const { items: cartItems } = useShopCart();
+  const cartCount = cartItems.reduce((sum, item) => sum + item.quantity, 0);
 
   let pathname = '';
   try {
@@ -28,13 +31,17 @@ function GlobalBottomBar() {
   }
 
   const isFavorites = pathname === '/favorites';
+  const isShop =
+    pathname === '/shop' ||
+    pathname.startsWith('/shop/') ||
+    pathname === '/cart';
   const isAbout = pathname === '/about';
   const isTools =
     pathname === '/two' ||
     pathname === '/(tabs)/two' ||
     pathname.startsWith('/tools');
 
-  const isInverters = !isFavorites && !isTools && !isAbout;
+  const isInverters = !isFavorites && !isTools && !isShop && !isAbout;
 
   const navigateToInverters = () => {
     if (pathname === '/' || pathname === '/(tabs)' || pathname === '/(tabs)/index') {
@@ -55,6 +62,13 @@ function GlobalBottomBar() {
       return;
     }
     router.replace('/(tabs)/two');
+  };
+
+  const navigateToShop = () => {
+    if (pathname === '/shop') {
+      return;
+    }
+    router.replace('/shop');
   };
 
   return (
@@ -169,6 +183,55 @@ function GlobalBottomBar() {
           numberOfLines={1}
         >
           {tr(language, 'tabTools')}
+        </Text>
+      </Pressable>
+
+      {/* SHOP TAB */}
+      <Pressable
+        accessibilityRole="tab"
+        accessibilityState={{ selected: isShop }}
+        accessibilityLabel={tr(language, 'tabShop')}
+        onPress={navigateToShop}
+        style={styles.tabButton}
+      >
+        <View style={styles.iconContainer}>
+          <FontAwesome
+            name="shopping-cart"
+            size={20}
+            color={isShop ? colors.signal : colors.textFaint}
+            style={styles.icon}
+          />
+          {cartCount > 0 && (
+            <View
+              style={[
+                styles.badge,
+                {
+                  backgroundColor: isShop ? colors.signal : colors.ruleStrong,
+                },
+              ]}
+            >
+              <Text
+                style={[
+                  styles.badgeText,
+                  { color: isShop ? colors.signalInk : colors.text },
+                ]}
+              >
+                {cartCount > 99 ? '99+' : cartCount}
+              </Text>
+            </View>
+          )}
+        </View>
+        <Text
+          style={[
+            styles.label,
+            {
+              color: isShop ? colors.signal : colors.textFaint,
+              marginTop: isHindi ? 3 : 1,
+            },
+          ]}
+          numberOfLines={1}
+        >
+          {tr(language, 'tabShop')}
         </Text>
       </Pressable>
     </View>

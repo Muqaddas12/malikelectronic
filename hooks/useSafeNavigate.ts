@@ -28,6 +28,7 @@ export function useSafeNavigate() {
     isNavigating.current = true;
     if (router.canGoBack()) router.back();
     else if (pathname.startsWith('/inverter/fault/') && typeof id === 'string') router.replace({ pathname: '/inverter/[id]', params: { id } });
+    else if (pathname.startsWith('/shop/')) router.replace('/shop');
     else router.replace(pathname.startsWith('/tools/') ? '/(tabs)/two' : '/(tabs)');
     setTimeout(() => {
       isNavigating.current = false;

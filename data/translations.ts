@@ -20,6 +20,8 @@ export const t: Translations = {
     privacyPolicySubtitle: 'Zero personal data collection policy',
     about: 'About App & Author',
     aboutSubtitle: 'Author, app version, specs & info',
+    shop: 'Component Shop',
+    shopSubtitle: 'MOSFETs, ICs, relays & inverter spares',
     supportModalTitle: 'Technical Support & Help',
     supportModalDesc:
       'For inverter repair assistance, spare parts, and PCB troubleshooting queries, contact MaliK Electronic.',
@@ -170,6 +172,7 @@ export const t: Translations = {
     tabInverters: 'Inverters',
     tabFavorites: 'Favorites',
     tabTools: 'Tools',
+    tabShop: 'Shop',
   },
 
   hi: {
@@ -188,6 +191,8 @@ export const t: Translations = {
     privacyPolicySubtitle: 'शून्य डेटा संग्रह व गोपनीयता नियम',
     about: 'ऐप और लेखक के बारे में',
     aboutSubtitle: 'लेखक, ऐप वर्ज़न, विवरण और जानकारी',
+    shop: 'कंपोनेंट शॉप (Shop)',
+    shopSubtitle: 'MOSFETs, ICs, रिले और इन्वर्टर स्पेयर पार्ट्स',
     supportModalTitle: 'तकनीकी सहायता और संपर्क',
     supportModalDesc:
       'इन्वर्टर रिपेयर, पार्ट्स और तकनीकी जानकारी के लिए मालिक इलेक्ट्रॉनिक से संपर्क करें।',
@@ -338,6 +343,7 @@ export const t: Translations = {
     tabInverters: 'इन्वर्टर',
     tabFavorites: 'पसंदीदा',
     tabTools: 'टूल्स',
+    tabShop: 'शॉप',
   },
 };
 

@@ -1,10 +1,13 @@
 import React, { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
+import FontAwesome from '@expo/vector-icons/FontAwesome';
+import { usePathname } from 'expo-router';
 
 import Sidebar from '@/components/Sidebar';
 import {
   layout,
   lineFor,
+  mono,
   radius,
   size,
   space,
@@ -14,6 +17,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { useTheme } from '@/context/ThemeContext';
 import { tr } from '@/data/translations';
 import { useSafeNavigate } from '@/hooks/useSafeNavigate';
+import { useShopCart } from '@/utils/shopCartStore';
 
 type AppHeaderProps = {
   title?: string;
@@ -22,6 +26,7 @@ type AppHeaderProps = {
   backLabel?: string;
   onBackPress?: () => void;
   showMenu?: boolean;
+  showCart?: boolean;
   rightComponent?: React.ReactNode;
 };
 
@@ -32,12 +37,24 @@ export default function AppHeader({
   backLabel,
   onBackPress,
   showMenu = true,
+  showCart = true,
   rightComponent,
 }: AppHeaderProps) {
   const { language, isHindi } = useLanguage();
   const { colors } = useTheme();
-  const { safeBack } = useSafeNavigate();
+  const { safeBack, safePush } = useSafeNavigate();
+  const { items: cartItems } = useShopCart();
   const [sidebarVisible, setSidebarVisible] = useState(false);
+
+  let pathname = '';
+  try {
+    pathname = usePathname();
+  } catch {
+    pathname = '';
+  }
+
+  const cartCount = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+  const isOnCart = pathname === '/cart';
 
   const handleBack = () => {
     if (onBackPress) onBackPress();
@@ -151,13 +168,67 @@ export default function AppHeader({
                   />
                 </View>
 
-                <Text
-                  style={[styles.brandName, { color: colors.textDim }]}
-                  numberOfLines={1}
-                >
-                  {tr(language, 'appName')}
-                </Text>
+                {!showBack && (
+                  <Text
+                    style={[styles.brandName, { color: colors.textDim }]}
+                    numberOfLines={1}
+                  >
+                    {tr(language, 'appName')}
+                  </Text>
+                )}
               </View>
+            )}
+
+            {showCart && (
+              <Pressable
+                onPress={() => {
+                  if (!isOnCart) safePush('/cart');
+                }}
+                accessibilityRole="button"
+                accessibilityLabel={
+                  isHindi
+                    ? `शॉपिंग कार्ट (${cartCount})`
+                    : `Shopping cart (${cartCount})`
+                }
+                hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
+                style={({ pressed }) => [
+                  styles.cartButton,
+                  {
+                    borderColor:
+                      isOnCart || cartCount > 0 ? colors.signal : colors.rule,
+                    backgroundColor: isOnCart
+                      ? colors.signalSoft
+                      : pressed
+                        ? colors.panelRaised
+                        : colors.panel,
+                  },
+                ]}
+              >
+                <FontAwesome
+                  name="shopping-cart"
+                  size={15}
+                  color={
+                    isOnCart || cartCount > 0 ? colors.signal : colors.textDim
+                  }
+                />
+                {cartCount > 0 && (
+                  <View
+                    style={[
+                      styles.cartBadge,
+                      { backgroundColor: colors.signal },
+                    ]}
+                  >
+                    <Text
+                      style={[
+                        styles.cartBadgeText,
+                        { color: colors.signalInk },
+                      ]}
+                    >
+                      {cartCount > 99 ? '99+' : cartCount}
+                    </Text>
+                  </View>
+                )}
+              </Pressable>
             )}
           </View>
         </View>
@@ -272,8 +343,36 @@ const styles = StyleSheet.create({
   rightActions: {
     flexDirection: 'row',
     alignItems: 'center',
+    gap: space.sm,
     flexShrink: 1,
     marginLeft: space.md,
+  },
+
+  cartButton: {
+    height: 38,
+    minWidth: 38,
+    paddingHorizontal: space.sm + 2,
+    borderRadius: radius.md,
+    borderWidth: StyleSheet.hairlineWidth,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 6,
+  },
+
+  cartBadge: {
+    minWidth: 18,
+    height: 18,
+    borderRadius: 9,
+    paddingHorizontal: 4,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+
+  cartBadgeText: {
+    fontFamily: mono,
+    fontSize: 10,
+    fontWeight: weight.bold,
   },
 
   brand: {

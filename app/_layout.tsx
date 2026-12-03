@@ -169,6 +169,9 @@ function RootShell() {
         >
           <Stack.Screen name="(tabs)" />
           <Stack.Screen name="favorites" />
+          <Stack.Screen name="shop" />
+          <Stack.Screen name="shop/[id]" />
+          <Stack.Screen name="cart" />
           <Stack.Screen name="about" />
           <Stack.Screen name="inverter/[id]" />
           <Stack.Screen name="inverter/fault/[faultId]" />

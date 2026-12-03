@@ -206,7 +206,7 @@ export default function Sidebar({ visible, onClose }: Props) {
   if (!visible) return null;
 
   const appVersion = Constants.expoConfig?.version ?? appConfig.expo.version;
-  const go = (path: '/(tabs)' | '/(tabs)/two' | '/favorites' | '/about') => {
+  const go = (path: '/(tabs)' | '/(tabs)/two' | '/favorites' | '/shop' | '/about') => {
     onClose();
     safePush(path);
   };
@@ -301,6 +301,12 @@ export default function Sidebar({ visible, onClose }: Props) {
             title={tr(language, 'tools')}
             detail={tr(language, 'toolsSubtitle')}
             onPress={() => go('/(tabs)/two')}
+          />
+
+          <NavRow
+            title={tr(language, 'shop')}
+            detail={tr(language, 'shopSubtitle')}
+            onPress={() => go('/shop')}
           />
 
           <NavRow

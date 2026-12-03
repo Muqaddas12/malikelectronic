@@ -1,0 +1,1028 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-03",
+  "currency": "INR",
+  "currencySymbol": "₹",
+  "shop": {
+    "name": "MaliK Electronic Repair & Spares",
+    "phone": "+91 96909 60104",
+    "whatsapp": "919690960104",
+    "email": "muqaddasmalik781@gmail.com"
+  },
+  "categories": [
+    { "id": "all", "labelEn": "All Parts", "labelHi": "सभी पार्ट्स", "icon": "th-large" },
+    { "id": "ic", "labelEn": "ICs & Regulators", "labelHi": "ICs व रेगुलेटर", "icon": "microchip" },
+    { "id": "mosfet", "labelEn": "MOSFET & Transistors", "labelHi": "MOSFET व ट्रांजिस्टर", "icon": "bolt" },
+    { "id": "passive", "labelEn": "Caps, Diodes & Resistors", "labelHi": "कैपेसिटर, डायोड व रेजिस्टर", "icon": "sliders" },
+    { "id": "relay", "labelEn": "Relays", "labelHi": "रिले", "icon": "exchange" },
+    { "id": "module", "labelEn": "IC Bases & Fans", "labelHi": "IC बेस व फैन", "icon": "cogs" }
+  ],
+  "products": [
+    {
+      "id": "27712-ic-smd",
+      "sku": "ME-IC-27712-SMD",
+      "partNumber": "27712",
+      "name": "27712 IC SMD",
+      "nameHi": "27712 IC SMD",
+      "brand": "TI / Gate Driver Grade",
+      "category": "ic",
+      "packageType": "8-SOIC (SMD)",
+      "priceInr": 100,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 50,
+      "inStock": true,
+      "rating": 4.9,
+      "reviewCount": 34,
+      "imageKey": "soic8",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Inverter PCB Repair", "Motor Drives", "SMPS", "AC/DC Power Supplies"],
+      "highlights": [
+        "Output Current: 1.8 A peak source / 2.8 A peak sink",
+        "High-Side / Bootstrap Voltage: Up to 620 V (600 V max bootstrap)",
+        "Supply Voltage (VDD): 10 V to 20 V recommended (10 V to 17 V for MOSFETs)",
+        "Interlock, 150-ns deadtime, UVLO protection for VDD and HB, 50 V/ns dv/dt immunity",
+        "Package: 8-SOIC (SMD), operating temperature -40°C to +125°C"
+      ],
+      "highlightsHi": [
+        "आउटपुट करंट: 1.8 A पीक सोर्स / 2.8 A पीक सिंक",
+        "हाई-साइड / बूटस्ट्रैप वोल्टेज: 620 V तक (600 V मैक्स बूटस्ट्रैप)",
+        "सप्लाई वोल्टेज (VDD): 10 V से 20 V (MOSFETs के लिए 10 V से 17 V)",
+        "इंटरलॉक, 150-ns डेडटाइम, VDD व HB के लिए UVLO सुरक्षा, 50 V/ns dv/dt इम्युनिटी",
+        "पैकेज: 8-SOIC (SMD), तापमान रेंज -40°C से +125°C"
+      ],
+      "specs": {
+        "Part Number": "27712",
+        "Output Current": "1.8 A peak source / 2.8 A peak sink",
+        "High-Side / Bootstrap": "Up to 620 V (600 V max bootstrap)",
+        "Supply Voltage (VDD)": "10 V to 20 V (10–17 V for MOSFETs)",
+        "Deadtime & Protection": "150-ns deadtime, Interlock, UVLO (VDD & HB)",
+        "dv/dt Immunity": "50 V/ns",
+        "Package": "8-SOIC (SMD)",
+        "Operating Temp": "-40°C to +125°C"
+      },
+      "description": "High-frequency half-bridge gate driver IC in 8-SOIC SMD package for inverter PCB repair, motor drives, SMPS, and AC/DC power supplies.",
+      "descriptionHi": "इन्वर्टर PCB रिपेयर, मोटर ड्राइव, SMPS और AC/DC पावर सप्लाई के लिए 8-SOIC SMD पैकेज में हाई-फ्रीक्वेंसी गेट ड्राइवर IC।"
+    },
+    {
+      "id": "ir2110-ic-smd",
+      "sku": "ME-IC-IR2110-SMD",
+      "partNumber": "IR2110",
+      "name": "IR2110 IC SMD",
+      "nameHi": "IR2110 IC SMD",
+      "brand": "IR / Infineon Grade",
+      "category": "ic",
+      "packageType": "SOIC-16 (SMD)",
+      "priceInr": 90,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 75,
+      "inStock": true,
+      "rating": 4.9,
+      "reviewCount": 62,
+      "imageKey": "soic16",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Pure Sine Wave Inverters", "H-Bridge MOSFET Drivers", "SMPS"],
+      "highlights": [
+        "High-Side Voltage Rating: Up to 500V offset (IRS2110/IR2113 variants reach 600V)",
+        "Peak Output Current: Up to 2A source/sink",
+        "Gate Drive Supply (VCC): Typically 10V to 20V",
+        "Logic inputs compatible with 3.3V–5V (up to 20V) CMOS/LSTTL via HIN, LIN & SD",
+        "Switching Speed: ~120ns turn-on / ~94ns turn-off with matched propagation delays",
+        "Built-in UVLO protection & bootstrap floating supply support"
+      ],
+      "highlightsHi": [
+        "हाई-साइड वोल्टेज रेटिंग: 500V ऑफसेट तक (IRS2110/IR2113 600V तक)",
+        "पीक आउटपुट करंट: 2A सोर्स/सिंक तक",
+        "गेट ड्राइव सप्लाई (VCC): 10V से 20V",
+        "3.3V–5V (20V तक) CMOS/LSTTL लॉजिक इनपुट (HIN, LIN और SD पिन)",
+        "स्विचिंग स्पीड: ~120ns टर्न-ऑन / ~94ns टर्न-ऑफ",
+        "इन-बिल्ट UVLO सुरक्षा और बूटस्ट्रैप फ्लोटिंग सप्लाई सपोर्ट"
+      ],
+      "specs": {
+        "Part Number": "IR2110",
+        "High-Side Offset": "Up to 500 V",
+        "Peak Output Current": "Up to 2 A source / sink",
+        "Gate Drive Supply (VCC)": "10 V to 20 V",
+        "Logic Supply & Inputs": "3.3V–5V (up to 20V) HIN, LIN, SD",
+        "Switching Speed": "~120 ns turn-on / ~94 ns turn-off",
+        "Protection": "Under-voltage lockout (UVLO), Bootstrap",
+        "Package": "SOIC-16 / SOP-16 (SMD)"
+      },
+      "description": "High- and low-side MOSFET/IGBT gate driver IC with independent HIN/LIN channels, shutdown pin (SD), UVLO, and bootstrap operation.",
+      "descriptionHi": "HIN/LIN चैनल, शटडाउन पिन (SD), UVLO और बूटस्ट्रैप सपोर्ट वाला हाई और लो-साइड MOSFET/IGBT गेट ड्राइवर SMD IC।"
+    },
+    {
+      "id": "1f-smd-transistor",
+      "sku": "ME-TR-1F-SOT23",
+      "partNumber": "1F (BC847 / BC847B)",
+      "name": "1F SMD Transistor (BC847 / BC847B)",
+      "nameHi": "1F SMD ट्रांजिस्टर (BC847 / BC847B)",
+      "brand": "General Purpose NPN",
+      "category": "mosfet",
+      "packageType": "SOT-23 (3-Pin SMD)",
+      "priceInr": 1,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 500,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 48,
+      "imageKey": "sot23",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Low-Power Switching", "Signal Amplification", "Feedback Circuits"],
+      "highlights": [
+        "Type: NPN silicon planar general-purpose transistor (BC847 / BC847B)",
+        "Collector-Emitter Voltage (VCE): Up to 45V–50V; VCBO: 50V; VEBO: 5V",
+        "Continuous Collector Current (IC): 100mA; Power Dissipation: ~200mW–330mW",
+        "Note on SMD Marking Codes: Marking 1F can vary by manufacturer/package — verify circuit context and pinout before replacing"
+      ],
+      "highlightsHi": [
+        "प्रकार: NPN सिलिकॉन जनरल-पर्पस ट्रांजिस्टर (BC847 / BC847B)",
+        "VCE: 45V–50V तक; VCBO: 50V; VEBO: 5V",
+        "कलेक्टर करंट (IC): 100mA; पावर डिसिपेशन: ~200mW–330mW",
+        "नोट: 1F जैसे SMD मार्किंग कोड निर्माता के अनुसार बदल सकते हैं — बदलने से पहले सर्किट और पिनआउट अवश्य जांचें"
+      ],
+      "specs": {
+        "SMD Marking": "1F (BC847 / BC847B)",
+        "Type": "NPN Silicon Planar Transistor",
+        "Package": "SOT-23 (3-pin SMD)",
+        "VCE": "45V – 50V",
+        "VCBO": "50V",
+        "VEBO": "5V",
+        "IC (Max)": "100 mA",
+        "Power Dissipation": "~200mW – 330mW @ 25°C"
+      },
+      "description": "General-purpose NPN SOT-23 SMD transistor (marking 1F / BC847B) for low-power switching, signal amplification, and inverter feedback circuits. Always verify circuit context and pinout when matching SMD marking codes.",
+      "descriptionHi": "लो-पावर स्विचिंग, सिग्नल एम्प्लीफिकेशन और फीडबैक सर्किट के लिए NPN SOT-23 SMD ट्रांजिस्टर (मार्किंग 1F / BC847B)।"
+    },
+    {
+      "id": "3f-smd-transistor",
+      "sku": "ME-TR-3F-SOT23",
+      "partNumber": "3F (BC857B)",
+      "name": "3F SMD Transistor (BC857B)",
+      "nameHi": "3F SMD ट्रांजिस्टर (BC857B)",
+      "brand": "General Purpose PNP",
+      "category": "mosfet",
+      "packageType": "SOT-23 (SMD)",
+      "priceInr": 1,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 500,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 41,
+      "imageKey": "sot23",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Signal Switching", "Driver Pre-Stage", "Feedback Circuits"],
+      "highlights": [
+        "Type: PNP Bipolar Junction Transistor (BC857B)",
+        "Common Package: SOT-23 (variants exist in SOT-323, SOT-416, TSLP-3-1)",
+        "Collector-Emitter Voltage (VCEO): -45 V; VCBO: -50 V",
+        "Continuous Collector Current (IC): -100 mA; Current Gain (hFE): ~220–475",
+        "Transition Frequency (fT): 100 MHz; Power Dissipation (PD): ~250 mW"
+      ],
+      "highlightsHi": [
+        "प्रकार: PNP बाइपोलर ट्रांजिस्टर (BC857B)",
+        "पैकेज: SOT-23 SMD",
+        "VCEO: -45 V; VCBO: -50 V",
+        "कलेक्टर करंट (IC): -100 mA; करंट गेन (hFE): ~220–475",
+        "ट्रांजिशन फ्रीक्वेंसी (fT): 100 MHz; पावर डिसिपेशन (PD): ~250 mW"
+      ],
+      "specs": {
+        "SMD Marking": "3F (BC857B)",
+        "Type": "PNP BJT",
+        "Package": "SOT-23",
+        "VCEO": "-45 V",
+        "VCBO": "-50 V",
+        "IC": "-100 mA",
+        "hFE": "~220 – 475",
+        "fT": "100 MHz",
+        "Power Dissipation": "~250 mW"
+      },
+      "description": "General-purpose PNP SMD transistor (marking 3F / BC857B) complementary to BC847B for inverter control and signal switching stages.",
+      "descriptionHi": "इन्वर्टर कंट्रोल और सिग्नल स्विचिंग स्टेज के लिए 3F (BC857B) PNP SMD ट्रांजिस्टर।"
+    },
+    {
+      "id": "7805-smd",
+      "sku": "ME-IC-7805-SMD",
+      "partNumber": "7805 SMD",
+      "name": "7805 SMD 5V Voltage Regulator",
+      "nameHi": "7805 SMD 5V वोल्टेज रेगुलेटर",
+      "brand": "ST / OnSemi Grade",
+      "category": "ic",
+      "packageType": "TO-252 / DPAK (SMD)",
+      "priceInr": 10,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 180,
+      "inStock": true,
+      "rating": 4.9,
+      "reviewCount": 55,
+      "imageKey": "dpak7805",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["5V Microcontroller Supply", "Luminous / Microtek SMD Boards"],
+      "highlights": [
+        "Fixed +5V regulated DC output for microcontroller and logic rails",
+        "Surface-mount DPAK (TO-252) package with thermal tab"
+      ],
+      "highlightsHi": [
+        "माइक्रोकंट्रोलर व लॉजिक रेल के लिए स्थिर +5V DC आउटपुट",
+        "थर्मल टैब के साथ DPAK (TO-252) SMD पैकेज"
+      ],
+      "specs": {
+        "Part Number": "7805 / L7805 SMD",
+        "Output Voltage": "+5 V DC",
+        "Package": "TO-252 (DPAK)"
+      },
+      "description": "5V fixed positive SMD linear voltage regulator for inverter MCU and 5V control logic rails.",
+      "descriptionHi": "इन्वर्टर MCU और 5V कंट्रोल लॉजिक सप्लाई के लिए 7805 SMD वोल्टेज रेगुलेटर।"
+    },
+    {
+      "id": "eco-watt-ic-old",
+      "sku": "ME-IC-ECOWATT-OLD",
+      "partNumber": "Eco Watt IC (Old)",
+      "name": "Eco Watt IC Old (28-Pin DIP)",
+      "nameHi": "Eco Watt IC Old (28-पिन DIP)",
+      "brand": "Luminous Eco Watt Compatible",
+      "category": "ic",
+      "packageType": "DIP-28",
+      "priceInr": 150,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 25,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 31,
+      "imageKey": "dip28",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Luminous Eco Watt Old PCB"],
+      "highlights": [
+        "28-pin DIP controller IC for older Eco Watt inverter PCBs",
+        "Verify PCB version and socket pinout before installation"
+      ],
+      "highlightsHi": [
+        "पुराने Eco Watt इन्वर्टर PCB के लिए 28-पिन DIP कंट्रोलर IC",
+        "लगाने से पहले PCB वर्ज़न और सॉकेट पिनआउट अवश्य मिलाएं"
+      ],
+      "specs": {
+        "Part": "Eco Watt IC (Old)",
+        "Package": "DIP-28 Through-Hole"
+      },
+      "description": "Replacement 28-pin DIP controller IC for older Luminous Eco Watt inverter control boards.",
+      "descriptionHi": "पुराने Luminous Eco Watt इन्वर्टर कंट्रोल बोर्ड के लिए 28-पिन DIP कंट्रोलर IC।"
+    },
+    {
+      "id": "28-pin-ic-base",
+      "sku": "ME-BASE-28PIN",
+      "partNumber": "28-Pin IC Base",
+      "name": "28 Pin IC Base Socket",
+      "nameHi": "28 पिन IC बेस सॉकेट",
+      "brand": "Standard DIP Socket",
+      "category": "module",
+      "packageType": "DIP-28 Socket",
+      "priceInr": 10,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 200,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 27,
+      "imageKey": "icbase",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["28-Pin Microcontrollers", "Eco Watt / PIC16F72 Boards"],
+      "highlights": [
+        "Allows tool-free microcontroller IC replacement without desoldering",
+        "Dual-wipe spring contacts for tight pin grip"
+      ],
+      "highlightsHi": [
+        "बिना डीसोल्डरिंग के आसानी से 28-पिन IC बदलने के लिए उपयुक्त",
+        "मज़बूत पकड़ के लिए डुअल-वाइप कॉन्टैक्ट्स"
+      ],
+      "specs": {
+        "Pins": "28-Pin",
+        "Pitch": "2.54 mm",
+        "Type": "DIP IC Socket Base"
+      },
+      "description": "28-pin DIP IC socket base for mounting inverter microcontrollers safely during PCB repair.",
+      "descriptionHi": "PCB रिपेयर के दौरान 28-पिन माइक्रोकंट्रोलर को सुरक्षित रूप से लगाने के लिए IC बेस सॉकेट।"
+    },
+    {
+      "id": "15-ohm-resistor",
+      "sku": "ME-RES-15R",
+      "partNumber": "15 Ω Resistor",
+      "name": "15 Ohm Resistor (DIP Axial)",
+      "nameHi": "15 ओम रेजिस्टर (DIP)",
+      "brand": "Standard Axial",
+      "category": "passive",
+      "packageType": "Axial Through-Hole",
+      "priceInr": 1,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 1000,
+      "inStock": true,
+      "rating": 4.7,
+      "reviewCount": 39,
+      "imageKey": "resistor",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["MOSFET Gate Drive", "Inverter Gate Resistors"],
+      "highlights": [
+        "15 Ohm axial resistor commonly used on MOSFET gate drive paths",
+        "Tinned copper axial leads"
+      ],
+      "highlightsHi": [
+        "MOSFET गेट ड्राइव पथ में उपयोग होने वाला 15 ओम एक्सियल रेजिस्टर",
+        "टिन्ड कॉपर लीड्स"
+      ],
+      "specs": {
+        "Resistance": "15 Ω",
+        "Mounting": "Axial Through-Hole"
+      },
+      "description": "15 Ohm axial through-hole resistor commonly replaced alongside burnt MOSFET gate drive sections.",
+      "descriptionHi": "MOSFET गेट ड्राइव सेक्शन रिपेयर में मुख्य रूप से इस्तेमाल होने वाला 15 ओम रेजिस्टर।"
+    },
+    {
+      "id": "2003-ic",
+      "sku": "ME-IC-ULN2003",
+      "partNumber": "2003 (ULN2003)",
+      "name": "2003 IC (ULN2003 Darlington Array)",
+      "nameHi": "2003 IC (ULN2003 रिले ड्राइवर)",
+      "brand": "TI / UTC Grade",
+      "category": "ic",
+      "packageType": "DIP-16",
+      "priceInr": 10,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 250,
+      "inStock": true,
+      "rating": 4.9,
+      "reviewCount": 64,
+      "imageKey": "dip16",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Relay Drive", "Buzzer & Cooling Fan Drive", "Home UPS PCBs"],
+      "highlights": [
+        "7-channel Darlington driver IC in 16-pin DIP package",
+        "Drives inverter changeover relays, buzzer, and 12V cooling fan"
+      ],
+      "highlightsHi": [
+        "16-पिन DIP पैकेज में 7-चैनल डार्लिंगटन ड्राइवर IC",
+        "इन्वर्टर चेंजओवर रिले, बज़र और 12V कूलिंग फैन चलाने के लिए"
+      ],
+      "specs": {
+        "Part Number": "ULN2003 / 2003",
+        "Channels": "7",
+        "Package": "DIP-16"
+      },
+      "description": "Standard 16-pin DIP 2003 (ULN2003) 7-channel Darlington transistor array for relay, fan, and buzzer driving.",
+      "descriptionHi": "रिले, फैन और बज़र चलाने के लिए मानक 16-पिन DIP 2003 (ULN2003) ड्राइवर IC।"
+    },
+    {
+      "id": "220uf-25v-capacitor",
+      "sku": "ME-CAP-220U25V",
+      "partNumber": "220µF / 25V",
+      "name": "220µF / 25V Electrolytic Capacitor",
+      "nameHi": "220µF / 25V इलेक्ट्रोलाइटिक कैपेसिटर",
+      "brand": "Standard Radial",
+      "category": "passive",
+      "packageType": "Radial Electrolytic",
+      "priceInr": 5,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 400,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 33,
+      "imageKey": "capacitor",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["12V VCC Filtering", "Regulator Input/Output", "Driver Supply"],
+      "highlights": [
+        "220µF 25V radial aluminum electrolytic capacitor",
+        "Used across 12V control rails and regulator filtering"
+      ],
+      "highlightsHi": [
+        "220µF 25V रेडियल एल्युमिनियम इलेक्ट्रोलाइटिक कैपेसिटर",
+        "12V कंट्रोल रेल और रेगुलेटर फ़िल्टरिंग में उपयोगी"
+      ],
+      "specs": {
+        "Capacitance": "220 µF",
+        "Rated Voltage": "25 V DC",
+        "Package": "Radial Through-Hole"
+      },
+      "description": "220µF 25V radial electrolytic capacitor for inverter control board DC power filtering.",
+      "descriptionHi": "इन्वर्टर कंट्रोल बोर्ड DC सप्लाई फ़िल्टरिंग के लिए 220µF 25V इलेक्ट्रोलाइटिक कैपेसिटर।"
+    },
+    {
+      "id": "47uf-63v-capacitor",
+      "sku": "ME-CAP-47U63V",
+      "partNumber": "47µF / 63V",
+      "name": "47µF / 63V Electrolytic Capacitor",
+      "nameHi": "47µF / 63V इलेक्ट्रोलाइटिक कैपेसिटर",
+      "brand": "Standard Radial",
+      "category": "passive",
+      "packageType": "Radial Electrolytic",
+      "priceInr": 2,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 500,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 29,
+      "imageKey": "capacitor",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Bootstrap Supply", "SMPS Startup VCC", "Gate Driver Rails"],
+      "highlights": [
+        "47µF 63V radial electrolytic capacitor",
+        "Common in SMPS startup VCC and bootstrap driver sections"
+      ],
+      "highlightsHi": [
+        "47µF 63V रेडियल इलेक्ट्रोलाइटिक कैपेसिटर",
+        "SMPS स्टार्टअप VCC और बूटस्ट्रैप सेक्शन में उपयोगी"
+      ],
+      "specs": {
+        "Capacitance": "47 µF",
+        "Rated Voltage": "63 V DC",
+        "Package": "Radial Through-Hole"
+      },
+      "description": "47µF 63V radial electrolytic capacitor widely used in inverter VCC startup and bootstrap decoupling.",
+      "descriptionHi": "इन्वर्टर VCC स्टार्टअप और बूटस्ट्रैप फ़िल्टरिंग के लिए 47µF 63V रेडियल कैपेसिटर।"
+    },
+    {
+      "id": "16-pin-ic-base",
+      "sku": "ME-BASE-16PIN",
+      "partNumber": "16-Pin IC Base",
+      "name": "16 Pin IC Base Socket",
+      "nameHi": "16 पिन IC बेस सॉकेट",
+      "brand": "Standard DIP Socket",
+      "category": "module",
+      "packageType": "DIP-16 Socket",
+      "priceInr": 3,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 350,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 24,
+      "imageKey": "icbase",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["ULN2003", "SG3525", "CD4047", "16-Pin DIP ICs"],
+      "highlights": [
+        "Fits all standard 16-pin DIP ICs (SG3525, ULN2003, etc.)",
+        "Prevents IC heat damage during soldering"
+      ],
+      "highlightsHi": [
+        "सभी मानक 16-पिन DIP IC (SG3525, ULN2003 आदि) के लिए उपयुक्त",
+        "सोल्डरिंग के समय IC को हीट से बचाता है"
+      ],
+      "specs": {
+        "Pins": "16-Pin",
+        "Pitch": "2.54 mm",
+        "Type": "DIP IC Socket Base"
+      },
+      "description": "16-pin DIP IC socket base for easy replacement of SG3525, ULN2003, and other 16-pin DIP chips.",
+      "descriptionHi": "SG3525, ULN2003 और अन्य 16-पिन DIP IC लगाने के लिए 16-पिन IC बेस सॉकेट।"
+    },
+    {
+      "id": "jqx-14ff3-s-112d-relay",
+      "sku": "ME-REL-JQX14FF3",
+      "partNumber": "JQX-14FF3-S-112D",
+      "name": "JQX-14FF3-S-112D Relay",
+      "nameHi": "JQX-14FF3-S-112D रिले",
+      "brand": "JQX / 12V DC Relay",
+      "category": "relay",
+      "packageType": "PCB Power Relay",
+      "priceInr": 0,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 60,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 22,
+      "imageKey": "relay",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Inverter Changeover", "Stabilizers", "12V DC Relay Boards"],
+      "highlights": [
+        "12V DC coil PCB power relay (JQX-14FF3-S-112D)",
+        "Tap Add to Cart or WhatsApp/Call to confirm current batch price"
+      ],
+      "highlightsHi": [
+        "12V DC कॉइल PCB पावर रिले (JQX-14FF3-S-112D)",
+        "ताज़ा कीमत जानने के लिए कार्ट में जोड़ें या WhatsApp/कॉल करें"
+      ],
+      "specs": {
+        "Model": "JQX-14FF3-S-112D",
+        "Coil Voltage": "12 V DC",
+        "Mounting": "PCB Through-Hole"
+      },
+      "description": "JQX-14FF3-S-112D 12V DC PCB power relay for inverter changeover and auxiliary switching circuits. Confirm batch pricing via WhatsApp/Call.",
+      "descriptionHi": "इन्वर्टर चेंजओवर और स्विचिंग सर्किट के लिए JQX-14FF3-S-112D 12V DC PCB पावर रिले।"
+    },
+    {
+      "id": "2-5-inch-inverter-fan",
+      "sku": "ME-FAN-25IN",
+      "partNumber": "2.5\" Inverter Fan",
+      "name": "2.5 Inch Inverter Cooling Fan (12V DC)",
+      "nameHi": "2.5 इंच इन्वर्टर कूलिंग फैन (12V DC)",
+      "brand": "Brushless DC Fan",
+      "category": "module",
+      "packageType": "2.5 Inch (60mm) 12V DC",
+      "priceInr": 60,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 85,
+      "inStock": true,
+      "rating": 4.9,
+      "reviewCount": 49,
+      "imageKey": "fan",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Luminous", "Microtek", "Su-Kam", "Home UPS Cabinets"],
+      "highlights": [
+        "2.5 inch brushless DC cooling fan for inverter heatsink airflow",
+        "2-wire red/black DC lead ready for quick installation"
+      ],
+      "highlightsHi": [
+        "इन्वर्टर हीटसिंक ठंडा रखने के लिए 2.5 इंच ब्रशलेस DC कूलिंग फैन",
+        "2-वायर रेड/ब्लैक लीड के साथ आसान इंस्टॉलेशन"
+      ],
+      "specs": {
+        "Size": "2.5 Inch",
+        "Supply": "12 V DC Brushless",
+        "Leads": "2-Pin / Bare Wire (Red + / Black -)"
+      },
+      "description": "2.5 inch 12V DC brushless cooling fan for inverter and UPS cabinet thermal management.",
+      "descriptionHi": "इन्वर्टर और UPS कैबिनेट कूलिंग के लिए 2.5 इंच 12V DC ब्रशलेस कूलिंग फैन।"
+    },
+    {
+      "id": "324-smd-ic",
+      "sku": "ME-IC-324-SMD",
+      "partNumber": "324 SMD (LM324)",
+      "name": "324 SMD IC (Quad Op-Amp)",
+      "nameHi": "324 SMD IC (क्वाड ऑप-एम्प)",
+      "brand": "TI / ST Grade",
+      "category": "ic",
+      "packageType": "SOIC-14 (SMD)",
+      "priceInr": 10,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 240,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 44,
+      "imageKey": "soic16",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["SMD Inverter PCBs", "Battery Sense", "Overload & Charging Control"],
+      "highlights": [
+        "Quad operational amplifier in SOIC-14 SMD package",
+        "Used in battery sensing, overload, and charging feedback stages"
+      ],
+      "highlightsHi": [
+        "SOIC-14 SMD पैकेज में क्वाड ऑप-एम्प IC",
+        "बैटरी सेंस, ओवरलोड और चार्जिंग फीडबैक स्टेज में उपयोगी"
+      ],
+      "specs": {
+        "Part Number": "LM324 SMD",
+        "Channels": "4 (Quad Op-Amp)",
+        "Package": "SOIC-14 (SMD)"
+      },
+      "description": "Surface-mount 324 (LM324) quad op-amp IC for SMD inverter control and sensing circuits.",
+      "descriptionHi": "SMD इन्वर्टर कंट्रोल और सेंसिंग सर्किट के लिए 324 (LM324) क्वाड ऑप-एम्प SMD IC।"
+    },
+    {
+      "id": "358-smd-ic",
+      "sku": "ME-IC-358-SMD",
+      "partNumber": "358 SMD (LM358)",
+      "name": "358 SMD IC (Dual Op-Amp)",
+      "nameHi": "358 SMD IC (डुअल ऑप-एम्प)",
+      "brand": "TI / ST Grade",
+      "category": "ic",
+      "packageType": "SOIC-8 (SMD)",
+      "priceInr": 10,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 260,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 37,
+      "imageKey": "soic8",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Current Sense", "Mains Feedback", "SMD Inverter Boards"],
+      "highlights": [
+        "Dual operational amplifier in compact SOIC-8 SMD package",
+        "Commonly used in current sense and comparator circuits"
+      ],
+      "highlightsHi": [
+        "SOIC-8 SMD पैकेज में डुअल ऑप-एम्प IC",
+        "करंट सेंस और कम्पैरेटर सर्किट में उपयोगी"
+      ],
+      "specs": {
+        "Part Number": "LM358 SMD",
+        "Channels": "2 (Dual Op-Amp)",
+        "Package": "SOIC-8 (SMD)"
+      },
+      "description": "8-pin SOIC SMD dual operational amplifier IC (LM358) for current sensing and voltage comparator stages.",
+      "descriptionHi": "करंट सेंसिंग और वोल्टेज कम्पैरेटर स्टेज के लिए 8-पिन SOIC 358 (LM358) SMD IC।"
+    },
+    {
+      "id": "72295-smd-ic",
+      "sku": "ME-IC-72295-SMD",
+      "partNumber": "72295 SMD",
+      "name": "72295 SMD IC",
+      "nameHi": "72295 SMD IC",
+      "brand": "Inverter SMD Grade",
+      "category": "ic",
+      "packageType": "SMD IC",
+      "priceInr": 300,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 20,
+      "inStock": true,
+      "rating": 4.9,
+      "reviewCount": 18,
+      "imageKey": "soic16",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Inverter SMD Control Boards"],
+      "highlights": [
+        "72295 SMD IC for specialized inverter PCB repair",
+        "Verify exact board part marking before installation"
+      ],
+      "highlightsHi": [
+        "विशेष इन्वर्टर PCB रिपेयर के लिए 72295 SMD IC",
+        "लगाने से पहले बोर्ड पर पार्ट नंबर की पुष्टि करें"
+      ],
+      "specs": {
+        "Part Number": "72295",
+        "Package": "SMD"
+      },
+      "description": "72295 SMD integrated circuit for compatible inverter PCB repair.",
+      "descriptionHi": "संगत इन्वर्टर PCB रिपेयर के लिए 72295 SMD IC।"
+    },
+    {
+      "id": "4082-smd-ic",
+      "sku": "ME-IC-4082-SMD",
+      "partNumber": "4082 SMD",
+      "name": "4082 SMD IC",
+      "nameHi": "4082 SMD IC",
+      "brand": "SMD Logic / Inverter Grade",
+      "category": "ic",
+      "packageType": "SOIC-14 (SMD)",
+      "priceInr": 110,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 35,
+      "inStock": true,
+      "rating": 4.7,
+      "reviewCount": 19,
+      "imageKey": "soic16",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["SMD Inverter Control & Logic Boards"],
+      "highlights": [
+        "4082 SMD IC in surface-mount SOIC package",
+        "Check pinout orientation before soldering"
+      ],
+      "highlightsHi": [
+        "सरफेस-माउंट SOIC पैकेज में 4082 SMD IC",
+        "सोल्डरिंग से पहले पिन-1 दिशा जांचें"
+      ],
+      "specs": {
+        "Part Number": "4082",
+        "Package": "SOIC-14 (SMD)"
+      },
+      "description": "4082 SMD integrated circuit for inverter PCB repair and logic board replacement.",
+      "descriptionHi": "इन्वर्टर PCB रिपेयर और लॉजिक बोर्ड के लिए 4082 SMD IC।"
+    },
+    {
+      "id": "393-smd-ic",
+      "sku": "ME-IC-393-SMD",
+      "partNumber": "393 SMD (LM393)",
+      "name": "393 SMD IC (Dual Comparator)",
+      "nameHi": "393 SMD IC (डुअल कम्पैरेटर)",
+      "brand": "TI / ST Grade",
+      "category": "ic",
+      "packageType": "SOIC-8 (SMD)",
+      "priceInr": 20,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 160,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 32,
+      "imageKey": "soic8",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Voltage Comparator", "Overload & Low-Battery Trip", "SMPS"],
+      "highlights": [
+        "Dual differential voltage comparator in SOIC-8 SMD package",
+        "Open-collector outputs suitable for logic & fault trip lines"
+      ],
+      "highlightsHi": [
+        "SOIC-8 SMD पैकेज में डुअल वोल्टेज कम्पैरेटर IC",
+        "लॉजिक और फॉल्ट ट्रिप लाइन के लिए उपयुक्त"
+      ],
+      "specs": {
+        "Part Number": "LM393 SMD",
+        "Channels": "2 (Dual Comparator)",
+        "Package": "SOIC-8 (SMD)"
+      },
+      "description": "8-pin SOIC SMD dual voltage comparator IC (LM393) for inverter protection and sensing stages.",
+      "descriptionHi": "इन्वर्टर सुरक्षा और सेंसिंग स्टेज के लिए 8-पिन SOIC 393 (LM393) डुअल कम्पैरेटर SMD IC।"
+    },
+    {
+      "id": "irf3710-old-mosfet",
+      "sku": "ME-MOS-IRF3710-OLD",
+      "partNumber": "IRF3710 (Old)",
+      "name": "IRF3710 Old Power MOSFET",
+      "nameHi": "IRF3710 ओल्ड पावर MOSFET",
+      "brand": "IR Grade",
+      "category": "mosfet",
+      "packageType": "TO-220",
+      "priceInr": 12,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 140,
+      "inStock": true,
+      "rating": 4.7,
+      "reviewCount": 46,
+      "imageKey": "mosfet",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["12V / 24V Inverter Banks", "Budget PCB Repairs"],
+      "highlights": [
+        "100V N-Channel power MOSFET in TO-220 package (pulled/old stock)",
+        "Tested for gate-source and drain-source switching before dispatch"
+      ],
+      "highlightsHi": [
+        "TO-220 पैकेज में 100V N-चैनल पावर MOSFET (ओल्ड/पुल्ड स्टॉक)",
+        "डिस्पैच से पहले स्विचिंग और शॉर्ट की जांच की गई"
+      ],
+      "specs": {
+        "Part Number": "IRF3710 (Old)",
+        "Type": "N-Channel Power MOSFET",
+        "Package": "TO-220"
+      },
+      "description": "Budget-friendly IRF3710 (old stock) TO-220 power MOSFET for 12V/24V inverter output banks.",
+      "descriptionHi": "12V/24V इन्वर्टर आउटपुट बैंक के लिए किफायती IRF3710 (ओल्ड स्टॉक) TO-220 पावर MOSFET।"
+    },
+    {
+      "id": "bt140",
+      "sku": "ME-SCR-BT140",
+      "partNumber": "BT140",
+      "name": "BT140 Thyristor / SCR",
+      "nameHi": "BT140 थायरिस्टर / SCR",
+      "brand": "Philips / NXP Grade",
+      "category": "mosfet",
+      "packageType": "TO-220",
+      "priceInr": 15,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 95,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 26,
+      "imageKey": "mosfet",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Battery Charger Control", "AC Phase Control", "Inverter Charging Stage"],
+      "highlights": [
+        "BT140 SCR / Thyristor in TO-220 package",
+        "Used in inverter AC charging control and phase firing circuits"
+      ],
+      "highlightsHi": [
+        "TO-220 पैकेज में BT140 SCR / थायरिस्टर",
+        "इन्वर्टर AC चार्जिंग कंट्रोल और फेज़ कंट्रोल सर्किट में उपयोगी"
+      ],
+      "specs": {
+        "Part Number": "BT140",
+        "Type": "SCR / Thyristor",
+        "Package": "TO-220"
+      },
+      "description": "BT140 thyristor/SCR in TO-220 package for inverter battery charging and AC phase control circuits.",
+      "descriptionHi": "इन्वर्टर बैटरी चार्जिंग और AC फेज़ कंट्रोल सर्किट के लिए TO-220 पैकेज में BT140 थायरिस्टर/SCR।"
+    },
+    {
+      "id": "4700uf-35v-capacitor",
+      "sku": "ME-CAP-4700U35V",
+      "partNumber": "4700µF / 35V",
+      "name": "4700µF / 35V Electrolytic Capacitor",
+      "nameHi": "4700µF / 35V इलेक्ट्रोलाइटिक कैपेसिटर",
+      "brand": "High-Ripple Radial",
+      "category": "passive",
+      "packageType": "Radial Electrolytic",
+      "priceInr": 25,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 110,
+      "inStock": true,
+      "rating": 4.9,
+      "reviewCount": 52,
+      "imageKey": "capacitor",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["12V/24V Main Battery DC Bus", "DC Ripple Filtering"],
+      "highlights": [
+        "High-capacitance 4700µF 35V electrolytic filter capacitor",
+        "Reduces DC bus ripple on main battery supply rails"
+      ],
+      "highlightsHi": [
+        "हाई-कैपेसिटेंस 4700µF 35V फ़िल्टर कैपेसिटर",
+        "मुख्य बैटरी सप्लाई रेल पर DC रिपल कम करता है"
+      ],
+      "specs": {
+        "Capacitance": "4700 µF",
+        "Rated Voltage": "35 V DC",
+        "Package": "Radial Electrolytic"
+      },
+      "description": "Heavy-duty 4700µF 35V radial electrolytic capacitor for inverter main battery DC rail filtering.",
+      "descriptionHi": "इन्वर्टर मुख्य बैटरी DC रेल फ़िल्टरिंग के लिए हैवी-ड्यूटी 4700µF 35V इलेक्ट्रोलाइटिक कैपेसिटर।"
+    },
+    {
+      "id": "4148-dip-diode",
+      "sku": "ME-DIO-1N4148",
+      "partNumber": "1N4148 (DIP)",
+      "name": "4148 DIP Diode / Signal Diode (1N4148)",
+      "nameHi": "4148 DIP डायोड / सिग्नल डायोड (1N4148)",
+      "brand": "Vishay / NXP Grade",
+      "category": "passive",
+      "packageType": "DO-35 Axial DIP",
+      "priceInr": 1,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 1000,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 43,
+      "imageKey": "diode-1n4148",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["MOSFET Gate Discharge", "Signal Clamping", "Logic Protection"],
+      "highlights": [
+        "Fast switching glass axial diode (1N4148)",
+        "Commonly used in inverter MOSFET gate turn-off and signal paths"
+      ],
+      "highlightsHi": [
+        "तेज़ स्विचिंग ग्लास एक्सियल डायोड (1N4148)",
+        "MOSFET गेट टर्न-ऑफ और सिग्नल सुरक्षा पथ में उपयोगी"
+      ],
+      "specs": {
+        "Part Number": "1N4148",
+        "Package": "DO-35 Axial Glass",
+        "Type": "Fast Switching Diode"
+      },
+      "description": "1N4148 fast-switching axial glass diode (DO-35) used extensively in inverter gate drive and feedback logic.",
+      "descriptionHi": "इन्वर्टर गेट ड्राइव और फीडबैक लॉजिक में व्यापक रूप से उपयोग होने वाला 1N4148 डायोड।"
+    },
+    {
+      "id": "4007-diode-dip",
+      "sku": "ME-DIO-1N4007",
+      "partNumber": "1N4007 (DIP)",
+      "name": "4007 Diode DIP (1N4007 1A 1000V)",
+      "nameHi": "4007 डायोड DIP (1N4007 1A 1000V)",
+      "brand": "MIC / Vishay Grade",
+      "category": "passive",
+      "packageType": "DO-41 Axial DIP",
+      "priceInr": 1,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 1000,
+      "inStock": true,
+      "rating": 4.9,
+      "reviewCount": 67,
+      "imageKey": "diode-1n4007",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Bridge Rectifiers", "Relay Flyback Protection", "SMPS Input"],
+      "highlights": [
+        "1A 1000V general-purpose silicon rectifier diode",
+        "Used in auxiliary rectifiers and relay coil flyback protection"
+      ],
+      "highlightsHi": [
+        "1A 1000V जनरल-पर्पस सिलिकॉन रेक्टिफायर डायोड",
+        "ऑक्सिलरी रेक्टिफायर और रिले कॉइल सुरक्षा में उपयोगी"
+      ],
+      "specs": {
+        "Part Number": "1N4007",
+        "Current": "1 A",
+        "Reverse Voltage": "1000 V",
+        "Package": "DO-41 Axial"
+      },
+      "description": "Standard 1N4007 1A 1000V axial rectifier diode for power supplies, charging aux stages, and relay protection.",
+      "descriptionHi": "पावर सप्लाई, चार्जिंग ऑक्सिलरी स्टेज और रिले सुरक्षा के लिए मानक 1N4007 1A 1000V डायोड।"
+    },
+    {
+      "id": "bd139",
+      "sku": "ME-TR-BD139",
+      "partNumber": "BD139",
+      "name": "BD139 NPN Medium Power Transistor",
+      "nameHi": "BD139 NPN मीडियम पावर ट्रांजिस्टर",
+      "brand": "ST / NXP Grade",
+      "category": "mosfet",
+      "packageType": "TO-126",
+      "priceInr": 5,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 180,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 36,
+      "imageKey": "bd139",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["Driver Stage", "Fan / Relay Switching", "Voltage Regulation"],
+      "highlights": [
+        "NPN medium-power transistor rated 80V / 1.5A",
+        "Standard TO-126 package with mounting hole"
+      ],
+      "highlightsHi": [
+        "80V / 1.5A रेटेड NPN मीडियम-पावर ट्रांजिस्टर",
+        "माउंटिंग होल के साथ मानक TO-126 पैकेज"
+      ],
+      "specs": {
+        "Part Number": "BD139",
+        "Polarity": "NPN",
+        "VCEO": "80 V",
+        "IC (Max)": "1.5 A",
+        "Package": "TO-126"
+      },
+      "description": "BD139 80V 1.5A NPN medium-power TO-126 transistor used in inverter driver stages, fan control, and regulators.",
+      "descriptionHi": "इन्वर्टर ड्राइवर स्टेज, फैन कंट्रोल और रेगुलेटर में उपयोग होने वाला BD139 80V 1.5A TO-126 ट्रांजिस्टर।"
+    },
+    {
+      "id": "2200uf-35v-capacitor",
+      "sku": "ME-CAP-2200U35V",
+      "partNumber": "2200µF / 35V",
+      "name": "2200µF / 35V Electrolytic Capacitor",
+      "nameHi": "2200µF / 35V इलेक्ट्रोलाइटिक कैपेसिटर",
+      "brand": "Standard Radial",
+      "category": "passive",
+      "packageType": "Radial Electrolytic",
+      "priceInr": 12,
+      "unit": "per piece",
+      "unitHi": "प्रति पीस",
+      "minOrderQty": 1,
+      "stockQty": 150,
+      "inStock": true,
+      "rating": 4.8,
+      "reviewCount": 40,
+      "imageKey": "capacitor",
+      "thumbnail": "",
+      "images": [],
+      "compatibleWith": ["12V/24V DC Bus Filtering", "Power Supply Output"],
+      "highlights": [
+        "2200µF 35V radial aluminum electrolytic capacitor",
+        "Ideal for DC bus smoothing and power rail stabilization"
+      ],
+      "highlightsHi": [
+        "2200µF 35V रेडियल एल्युमिनियम इलेक्ट्रोलाइटिक कैपेसिटर",
+        "DC बस स्मूथिंग और पावर रेल स्टेबिलाइजेशन के लिए उपयुक्त"
+      ],
+      "specs": {
+        "Capacitance": "2200 µF",
+        "Rated Voltage": "35 V DC",
+        "Package": "Radial Electrolytic"
+      },
+      "description": "2200µF 35V radial electrolytic capacitor for inverter DC bus and power supply filtering.",
+      "descriptionHi": "इन्वर्टर DC बस और पावर सप्लाई फ़िल्टरिंग के लिए 2200µF 35V रेडियल इलेक्ट्रोलाइटिक कैपेसिटर।"
+    }
+  ]
+}
