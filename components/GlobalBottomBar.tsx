@@ -28,12 +28,13 @@ function GlobalBottomBar() {
   }
 
   const isFavorites = pathname === '/favorites';
+  const isAbout = pathname === '/about';
   const isTools =
     pathname === '/two' ||
     pathname === '/(tabs)/two' ||
     pathname.startsWith('/tools');
 
-  const isInverters = !isFavorites && !isTools;
+  const isInverters = !isFavorites && !isTools && !isAbout;
 
   const navigateToInverters = () => {
     if (pathname === '/' || pathname === '/(tabs)' || pathname === '/(tabs)/index') {

@@ -18,6 +18,8 @@ export const t: Translations = {
     support: 'Support & Help',
     privacyPolicy: 'Privacy Policy',
     privacyPolicySubtitle: 'Zero personal data collection policy',
+    about: 'About App & Author',
+    aboutSubtitle: 'Author, app version, specs & info',
     supportModalTitle: 'Technical Support & Help',
     supportModalDesc:
       'For inverter repair assistance, spare parts, and PCB troubleshooting queries, contact MaliK Electronic.',
@@ -25,7 +27,7 @@ export const t: Translations = {
     whatsapp: 'WhatsApp Support',
     address: 'Shop Address',
     addressText: 'MaliK Electronic Repair & Spares, Main Market',
-    phoneNum: '+91 98765 43210',
+    phoneNum: '+91 96909 60104',
 
     // Home screen
     selectInverter: 'Select Inverter',
@@ -184,6 +186,8 @@ export const t: Translations = {
     support: 'सहायता और संपर्क (Support)',
     privacyPolicy: 'गोपनीयता नीति (Privacy Policy)',
     privacyPolicySubtitle: 'शून्य डेटा संग्रह व गोपनीयता नियम',
+    about: 'ऐप और लेखक के बारे में',
+    aboutSubtitle: 'लेखक, ऐप वर्ज़न, विवरण और जानकारी',
     supportModalTitle: 'तकनीकी सहायता और संपर्क',
     supportModalDesc:
       'इन्वर्टर रिपेयर, पार्ट्स और तकनीकी जानकारी के लिए मालिक इलेक्ट्रॉनिक से संपर्क करें।',
@@ -191,7 +195,7 @@ export const t: Translations = {
     whatsapp: 'व्हाट्सएप सपोर्ट',
     address: 'दुकान का पता',
     addressText: 'मालिक इलेक्ट्रॉनिक रिपेयर और स्पेयर पार्ट्स, मेन मार्केट',
-    phoneNum: '+91 98765 43210',
+    phoneNum: '+91 96909 60104',
 
     // Home screen
     selectInverter: 'इन्वर्टर चुनें',

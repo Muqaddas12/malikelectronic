@@ -169,6 +169,7 @@ function RootShell() {
         >
           <Stack.Screen name="(tabs)" />
           <Stack.Screen name="favorites" />
+          <Stack.Screen name="about" />
           <Stack.Screen name="inverter/[id]" />
           <Stack.Screen name="inverter/fault/[faultId]" />
           <Stack.Screen name="tools/resistor-calculator" />

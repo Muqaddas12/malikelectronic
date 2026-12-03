@@ -6,7 +6,7 @@ Package ID    : com.muqaddas123.malikelectronic
 Developer     : MaliK Electronic Repair & Spares
 Version       : 1.0.0
 Effective Date: September 10, 2026
-Contact Email : support@mtbyown.com
+Contact Email : muqaddasmalik781@gmail.com
 ================================================================================
 
 1. INTRODUCTION
@@ -166,7 +166,7 @@ Policy or the practices of this App, please contact us:
 
   MaliK Electronic Repair & Spares
   Main Market
-  Email: support@mtbyown.com
+  Email: muqaddasmalik781@gmail.com
   Package: com.muqaddas123.malikelectronic
 
 ================================================================================

@@ -11,6 +11,8 @@ import {
     View,
 } from 'react-native';
 
+import Constants from 'expo-constants';
+import appConfig from '@/app.json';
 import {
     layout,
     lineFor,
@@ -203,7 +205,8 @@ export default function Sidebar({ visible, onClose }: Props) {
 
   if (!visible) return null;
 
-  const go = (path: '/(tabs)' | '/(tabs)/two' | '/favorites') => {
+  const appVersion = Constants.expoConfig?.version ?? appConfig.expo.version;
+  const go = (path: '/(tabs)' | '/(tabs)/two' | '/favorites' | '/about') => {
     onClose();
     safePush(path);
   };
@@ -312,6 +315,12 @@ export default function Sidebar({ visible, onClose }: Props) {
             onPress={() => setPrivacyVisible(true)}
           />
 
+          <NavRow
+            title={tr(language, 'about')}
+            detail={tr(language, 'aboutSubtitle')}
+            onPress={() => go('/about')}
+          />
+
           <View style={styles.settings}>
             <Segmented<Language>
               label={tr(language, 'language')}
@@ -342,7 +351,7 @@ export default function Sidebar({ visible, onClose }: Props) {
               <Text
                 style={[styles.footerVersion, { color: colors.textDim }]}
               >
-                {tr(language, 'version')} (v1.0.0)
+                {isHindi ? `संस्करण ${appVersion}` : `Version ${appVersion}`}
               </Text>
 
               <Pressable
@@ -390,7 +399,7 @@ export default function Sidebar({ visible, onClose }: Props) {
   );
 }
 
-function SupportDialog({
+export function SupportDialog({
   visible,
   onClose,
 }: {
@@ -403,6 +412,7 @@ function SupportDialog({
   const rows = [
     { label: tr(language, 'phone'), value: tr(language, 'phoneNum') },
     { label: tr(language, 'whatsapp'), value: tr(language, 'phoneNum') },
+    { label: isHindi ? 'ईमेल' : 'Email', value: 'muqaddasmalik781@gmail.com' },
     { label: tr(language, 'address'), value: tr(language, 'addressText') },
   ];
 
@@ -509,7 +519,7 @@ function SupportDialog({
   );
 }
 
-function PrivacyDialog({
+export function PrivacyDialog({
   visible,
   onClose,
 }: {
@@ -543,7 +553,7 @@ function PrivacyDialog({
         },
         {
           title: '✉️ संपर्क',
-          desc: 'MaliK Electronic Repair & Spares | Email: support@mtbyown.com',
+          desc: 'MaliK Electronic Repair & Spares | Email: muqaddasmalik781@gmail.com',
         },
       ]
     : [
@@ -569,7 +579,7 @@ function PrivacyDialog({
         },
         {
           title: '✉️ Contact & Support',
-          desc: 'MaliK Electronic Repair & Spares | Email: support@mtbyown.com',
+          desc: 'MaliK Electronic Repair & Spares | Email: muqaddasmalik781@gmail.com',
         },
       ];
 
